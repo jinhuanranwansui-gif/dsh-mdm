@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="Mister Download Manager">
+  <rect width="24" height="24" rx="5" fill="#2a78d6"/>
+  <path d="M12 5.5v8.5" stroke="#fff" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M8.2 10.6 12 14.4l3.8-3.8" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M6 18.2h12" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+</svg>

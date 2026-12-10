@@ -1,0 +1,5 @@
+- insert:
+    - id: mdm
+      name: dsh-mdm
+      config:
+        mdmHome: 'D:\tools\mdm\app\MisterDownloadManager-0.5.2-portable'
